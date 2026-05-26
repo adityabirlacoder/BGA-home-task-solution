@@ -1,0 +1,6 @@
+node_modules/
+blockchain.json
+.DS_Store
+.env
+apply_bga_solution.sh
+apply_bga_secp256k1_fix.sh
